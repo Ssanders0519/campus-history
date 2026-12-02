@@ -7,9 +7,10 @@ permalink: /submitting-your-essay/
 
 # Submitting Your Essay
 
-This is Part 3 of the [student guide](../student-guide/). Use it when your essay is finished, as described in [Part 2](../working-on-your-essay/). You will check your essay against a list, then send it to the main Campus History site with a pull request. A pull request is how you ask the project to add your work to the public site. Your instructor reviews it and merges it.
+This is Part 3 of the [student guide](../student-guide/). Use it when your essay is finished, as described in [Part 2](../working-on-your-essay/). You will check your essay against a list, send it to the main Campus History site with a pull request, and then submit your essay's address to the Campus History assignment in Canvas. A pull request is how you ask the project to add your work to the public site. I review it and merge it.
 
-Your course schedule gives the deadline. Open **one** pull request, when your essay is ready.
+Open **one** pull request, when your essay is ready. Your essay is not submitted until you have BOTH opened the pull request and submitted the address in Canvas (where your grade will be posted).
+
 
 ## The Checklist
 
@@ -82,7 +83,18 @@ Do this only after every box above is checked.
 5. **Add a title and a note.** Use a title such as `Essay: Mesa Vista Hall`. In the description box, write your name, your course, and your topic, such as `Your Name, your course, Mesa Vista Hall`. Add your website address too.
 6. **Click `Create pull request`.**
 
-That is it. Your pull request now appears on the main repository's `Pull requests` page, and your instructor will review it.
+Your pull request now appears on the main repository's `Pull requests` page, and your instructor will review it.
+
+## Submit Your Essay's Address in Canvas
+
+Your instructor keeps track of essays in Canvas, so the last step is to submit your essay's address there.
+
+1. **Copy your essay's address** from your website: `https://YOUR-USERNAME.github.io/campus-history/essays/your-folder-name/`. Open it in a new tab to check that it goes to your essay.
+2. **Submit it to the Campus History assignment in Canvas.** Submit only the address. Do not paste in the text of your essay.
+
+That is it. Your essay is submitted.
+
+## After You Submit
 
 ### If Your Instructor Asks for Changes
 

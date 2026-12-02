@@ -11,7 +11,7 @@ This is Part 1 of the [student guide](../student-guide/) to publishing on the Ca
 
 1. **Setting up your site and essay** (this page): make your own copy of the site, start your essay folder, and add your header image.
 2. **[Working on your essay](../working-on-your-essay/):** finish the metadata, write, add images and pull quotes, and check your work.
-3. **[Submitting your essay](../submitting-your-essay/):** go through the checklist and open a pull request.
+3. **[Submitting your essay](../submitting-your-essay/):** go through the checklist, open a pull request, and submit your essay's address in Canvas.
 
 <div class="alert alert-warning" markdown="1">
 

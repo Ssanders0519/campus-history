@@ -23,7 +23,7 @@ Publishing here is a bit like writing a paper, with a few extra steps. In outlin
 1. **You get your own copy of the site.** It lives under your GitHub username, so you can experiment freely without touching the public site.
 2. **You start your essay from a starter page** that already has all the pieces a finished essay needs, and you give it your own title, name, and header image.
 3. **You write.** You replace the starter's placeholder text with your research, add your own images with captions, and build a bibliography. Each time you save, your copy of the site rebuilds so you can see your essay as readers will.
-4. **You submit.** When your essay is finished, you run through a checklist and send your work to the main site with a pull request. Your instructor reviews it and publishes it.
+4. **You submit.** When your essay is finished, you run through a checklist, send your work to the main site with a pull request, and submit your essay's address in Canvas. Your instructor reviews the pull request and publishes your essay.
 
 Your course syllabus covers the assignment itself: the research, the writing, the due dates, and how your work is graded. The guide covers only the site.
 
