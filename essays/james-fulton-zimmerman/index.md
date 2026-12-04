@@ -23,15 +23,10 @@ James Fulton Zimmerman was born on September 11, 1887, in Glen Allen, Missouri. 
 <!-- Full-width figure. This is the default for any landscape photo wider than about 700px.
      image-path is just the filename: upload your images into this essay's folder,
      next to index.md. -->
+     
+essays/james-fulton-zimmerman/KIC Document 54.pdf
 
-{% include images/figure.html
-  class="img-center"
-  width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
-%}
-
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
+An image of the University campus pulled from UNM library records. 
 
 One of Zimmerman's biggest accomplishments was expanding the university's academic programs. In 1928, he established the College of Education, which eventually became today's
 College of Education and Human Sciences. In 1935, he helped establish the General College, now known as University College. In 1936, he created the College of Fine Arts,
